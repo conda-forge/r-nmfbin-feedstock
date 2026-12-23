@@ -3,7 +3,7 @@
 
 package:
   name: r-nmfbin
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 18394d37322cdcb6e40ba0e6d1913beffb1f25ec02c74e6803cd85f0c4825ebc
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
